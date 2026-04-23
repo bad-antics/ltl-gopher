@@ -1,0 +1,15 @@
+// ltl-gopher/main.ltl
+//
+// Gopher protocol (RFC 1436) client and server.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("ltl-gopher v0.1.0")
+    io::println("Gopher protocol (RFC 1436) client and server.")
+    0
+}
